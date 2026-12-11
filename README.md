@@ -45,3 +45,8 @@ Before building visuals, the raw dataset (`Online Retail.xlsx`, 541,909 rows) wa
 ## 🛠 Tools Used
 * **Microsoft Power BI Desktop** (Power Query, Data Modeling, Interactive Visualizations)
 * **Microsoft Excel** (Initial Data Exploration)
+* ## Dashboard Visuals
+![Chart 1](retailBI1.JPG)
+![Chart 2](retailBI2.JPG)
+![Chart 3](retailBI3.JPG)
+![Chart 4](retailBI4.JPG)
